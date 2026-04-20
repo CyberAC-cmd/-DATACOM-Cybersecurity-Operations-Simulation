@@ -6,12 +6,9 @@
 This project involved a high-pressure SOC simulation managed by Datacom. I acted as a consultant investigating a multi-stage data breach involving **APT34 activity**. The goal was to move beyond technical discovery into strategic risk assessment.
 
 ## 📊 Key Deliverables
-| Artifact | Description | Link |
-
-| :--- | :--- | :--- |
-| **Breach Impact Report (BIR)** | Analysis of the attack vector, data exfiltration scope, and business ramifications. | [📂 View BIR][BIR Datacomm.docx](https://github.com/user-attachments/files/26896876/BIR.Datacomm.docx) |
-| **Incident Threat Report** | Technical breakdown of IoCs (Indicators of Compromise) and remediation steps. | [📂 View Threat Report]([Threat and Vulnerability Identification - Datacomm.docx](https://github.com/user-attachments/files/26896827/Threat.and.Vulnerability.Identification.-.Datacomm.docx)) |
-| **Completion Certificate** | Verified credential from Datacom via Forage. | [🎓 View Certificate](./assets/certificate.pdf) |
+| **Breach Impact Report (BIR)** | Analysis of the attack vector, data exfiltration scope, and business ramifications. | [📂 View BIR](https://github.com/user-attachments/files/26896876/BIR.Datacomm.docx) 
+| **Incident Threat Report** | Technical breakdown of IoCs (Indicators of Compromise) and remediation steps. | [📂 View Threat Report](https://github.com/user-attachments/files/26896827/Threat.and.Vulnerability.Identification.-.Datacomm.docx) |
+| **Completion Certificate** | Verified credential from Datacom via Forage. | [🎓 View Certificate](https://www.theforage.com/completion-certificates/gCW7Xki5Y3vNpBmnn/yTszJTvkHFBH6zAn3_gCW7Xki5Y3vNpBmnn_69d326369ac693e0407b33a9_1775630555110_completion_certificate.pdf) |
 
 ## 🛠️ Technical Workflow
 - **Forensic Investigation:** Analysed system logs to identify unauthorized lateral movement.
